@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:openprinting:pycups:*:*:*:*:*:*:*:*",
+      "reason": "github OpenPrinting/pycups"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-cups:python3-cups:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cups-devel",
+      "gcc",
+      "git",
+      "make",
+      "python3-devel",
+      "python3-setuptools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/cups@2.0.4",
+    "purl_rpm": "pkg:rpm/python3-cups@2.0.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "cups",
+      "version": "2.0.4"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0f8ee0f7b890d762a0dbfa46ae08709cb026703dae710725e09dc05d4341907f",
+  "metadata_format": 2,
+  "package_dir": "python3-cups",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-cups.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pycups-2.0.4.tar.gz",
+        "gost12": "de0f02cee1e976c3e1147f1a24eaa2cbd4015b77696d264463d355e780a44d0c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pycups-2.0.4.tar.gz",
+        "remote_url": "https://github.com/OpenPrinting/pycups/releases/download/v2.0.4/pycups-2.0.4.tar.gz",
+        "sha256": "843e385c1dbf694996ca84ef02a7f30c28376035588f5fbeacd6bae005cf7c8d",
+        "size": 65105,
+        "token": "https://github.com/OpenPrinting/pycups/releases/download/v2.0.4/pycups-2.0.4.tar.gz",
+        "wanted": "pycups-2.0.4.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.4-1",
+    "gost12": "ffba96250f5fc9e1df7fd28d03fb142f165fee69c438e122207568637fec4400",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "python3-cups",
+    "preprocessed_sha256": "9da780416442e924da5f0ec6893a21c60859fc8ba257b179335d4eeb9273b31e",
+    "release": "1",
+    "sha256": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc",
+    "summary": "Python bindings for CUPS",
+    "url": "https://github.com/OpenPrinting/pycups/",
+    "version": "2.0.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "OpenPrinting/pycups"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

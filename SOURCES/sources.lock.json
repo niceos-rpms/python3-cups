@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pycups-2.0.4.tar.gz",
+      "gost12": "de0f02cee1e976c3e1147f1a24eaa2cbd4015b77696d264463d355e780a44d0c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pycups-2.0.4.tar.gz",
+      "remote_url": "https://github.com/OpenPrinting/pycups/releases/download/v2.0.4/pycups-2.0.4.tar.gz",
+      "sha256": "843e385c1dbf694996ca84ef02a7f30c28376035588f5fbeacd6bae005cf7c8d",
+      "size": 65105,
+      "token": "https://github.com/OpenPrinting/pycups/releases/download/v2.0.4/pycups-2.0.4.tar.gz",
+      "wanted": "pycups-2.0.4.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-cups",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0.4-1",
+    "name": "python3-cups",
+    "release": "1",
+    "version": "2.0.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-cups.spec",
+    "gost12": "ffba96250f5fc9e1df7fd28d03fb142f165fee69c438e122207568637fec4400",
+    "preprocessed_sha256": "9da780416442e924da5f0ec6893a21c60859fc8ba257b179335d4eeb9273b31e",
+    "sha256": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/OpenPrinting/pycups/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-cups",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cups"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0f8ee0f7b890d762a0dbfa46ae08709cb026703dae710725e09dc05d4341907f"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cups@2.0.4-1",
+      "type": "library",
+      "version": "2.0.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "843e385c1dbf694996ca84ef02a7f30c28376035588f5fbeacd6bae005cf7c8d"
+        }
+      ],
+      "name": "pycups-2.0.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/OpenPrinting/pycups/releases/download/v2.0.4/pycups-2.0.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pycups-2.0.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "cups",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-cups"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cups"
+        }
+      ],
+      "purl": "pkg:pypi/cups@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/OpenPrinting/pycups/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-cups",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cups"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0f8ee0f7b890d762a0dbfa46ae08709cb026703dae710725e09dc05d4341907f"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cups@2.0.4-1",
+      "type": "library",
+      "version": "2.0.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

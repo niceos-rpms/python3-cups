@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-cups",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.0.4-1",
+        "old": "2.0.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-cups",
+        "old": "python3-cups"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.0.4",
+        "old": "2.0.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "pycups-2.0.4.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc",
+      "exists_in_core": true,
+      "new_sha256": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc",
+      "old_lock_sha256": "b464b754830b6301790df2a7d5c631e44e22de46a7c0913f73b46cb355acd3dc"
+    },
+    "spec_file": "python3-cups.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-cups",
+  "run_id": "20260427T175349Z"
+}
